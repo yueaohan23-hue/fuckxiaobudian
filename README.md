@@ -110,7 +110,7 @@ MiniMax M4
 
 ### 作者
 
-清新@yuehaohan-hue
+清新@yueaohan-hue
 
 ### 版权说明
 
