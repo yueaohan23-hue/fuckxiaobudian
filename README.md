@@ -8,7 +8,7 @@ lsposed模块，需要root，致敬清新和minimax m4
 <br />
 
 <p align="center">
-  <a href="https://github.com/yueaohan23-hue/fuckxioabudian">
+  <a href="https://github.com/yueaohan23-hue/fuckxiaobudian">
     <img src="小步点图标_透明_512.png" alt="Logo" width="80" height="80">
   </a>
 
