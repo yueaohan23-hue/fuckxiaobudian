@@ -1,6 +1,6 @@
 # 小步点去广告
 
-lsposed模块，需要root，致敬清新和minimax m4
+lsposed模块，需要root，致敬清新和minimax m4，交流群1131916638
 
 <!-- PROJECT SHIELDS -->
 
@@ -14,7 +14,7 @@ lsposed模块，需要root，致敬清新和minimax m4
 
   <h3 align="center">草泥马的小步点广告</h3>
   <p align="center">
-    去除小步点广告，非常强大，内置很多策略，未唤醒的广告也能消杀，草泥马的小步点制作者，fuck you，致敬清和MiniMax M4
+    去除小步点广告，非常强大，内置很多策略，未唤醒的广告也能消杀，草泥马的小步点制作者，fuck you，致敬清和MiniMax M4，交流群1131916638
     <br />
     <a href="https://github.com/yueaohan23-hue/fuckxioabudian"><strong>探索本项目的文档 »</strong></a>
     <br />
@@ -45,6 +45,7 @@ lsposed模块，需要root，致敬清新和minimax m4
 
 需要lsp模块，作者lsp版本为2.1.1（7790），API 102
 小步点版本2.6.8
+有问题进群1131916638
 
 
 ###### **安装步骤**
@@ -111,6 +112,7 @@ MiniMax M4
 ### 作者
 
 清新@yueaohan-hue
+群1131916638
 
 ### 版权说明
 
