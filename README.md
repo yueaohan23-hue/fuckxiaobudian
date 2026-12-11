@@ -29,7 +29,7 @@ lsposed模块，需要root，致敬清新和minimax m4
 </p>
 
 
- 本篇README.md面向开发者
+ 本篇README.md面向使用者
  
 ## 目录
 
